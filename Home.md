@@ -1,1 +1,1 @@
-Welcome to the kotlin-shopping-list-cooroutine wiki!
+Welcome to the shopping-list wiki!
